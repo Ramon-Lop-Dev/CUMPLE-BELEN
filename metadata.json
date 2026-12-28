@@ -1,0 +1,6 @@
+{
+  "name": "Odalys — Mis 22 Años",
+  "description": "Invitación interactiva en acuarela para celebrar los 22 años de Odalys Lopez.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
